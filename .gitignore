@@ -10,7 +10,7 @@
 *.synctex.gz
 *.toc
 *.dvi
-*.pdf
+main.pdf
 out/
 !KUT_ele_pLaTeX_ver.pdf
 !KUT_ele_LuaTeX_ver.pdf
