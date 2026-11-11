@@ -41,7 +41,8 @@ Overleafのコンパイル時間の制限が厳しくなったため，CloudLaTe
 - [CloudLaTeX](https://cloudlatex.io)
 
 ## 連絡事項
-FAQとQ&Aの作成中．メールや[Webex](https://www.webex.com/ja/index.html)で質問受付中です！
+FAQとQ&Aの作成中．メールや[Webex](https://www.webex.com/ja/index.html)、[GitHub Issues](https://github.com/RikuMaedaaa/KUT_ele_templates/issues)で質問受付中です！  
+機能追加やバグ修正のプルリクエストも大歓迎です!
 
 ## 作成者の能力不足でできなかったところ
 以下の箇所やそれ以外で気になったところを変えることのできる人募集です！！！というか作って配布して欲しいです！！！
