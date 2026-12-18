@@ -61,7 +61,7 @@ FAQとQ&Aの作成中．メールや[Webex](https://www.webex.com/ja/index.html)
 * 2026年 4月12日
   - 管理者とURLが変更になりました．
 * 2026年 4月16日
-  - biblatexからbibtexに変更しました．binlatexを使いたい場合は`git revert eec8b20450ae117235d72176fe0c7ab6e2b32da1  7311e80d23e48a85e1ee3b12388fb78df37113bb`を実行してください．
+  - biblatexからbibtexに変更しました．biblatexを使いたい場合は`git revert eec8b20450ae117235d72176fe0c7ab6e2b32da1  7311e80d23e48a85e1ee3b12388fb78df37113bb`を実行してください．
 
 ## 問い合わせ先
 高知工科大学大学院 工学研究科基盤工学専攻 1年　前田凜空 (2026年4月現在)
